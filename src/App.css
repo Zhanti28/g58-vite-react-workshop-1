@@ -1,0 +1,49 @@
+body {
+  background-color: #f5f6f8;
+}
+
+.app-wrapper {
+  padding: 0;
+}
+
+.sidebar-col {
+  background-color: #ffffff;
+  border-right: 1px solid #dee2e6;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background-color: #fff;
+}
+
+.main-content {
+  padding: 2rem;
+}
+
+.search-box {
+  width: 100%;
+  max-width: 320px;
+}
+
+.search-box .form-control {
+  padding-right: 2.5rem;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  color: #6c757d;
+}
+
+.attachment-preview {
+  min-height: 60px;
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  background-color: #fff;
+}
+
+.todo-item {
+  background-color: #fff;
+}
